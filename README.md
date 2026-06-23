@@ -1,2 +1,2 @@
 # apnacollege-demo
-This is my First get repository
+This is my First git repository
